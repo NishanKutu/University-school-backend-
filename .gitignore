@@ -1,1 +1,37 @@
+# Environment & Secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+vendor/
+
+# Build & Compiled Outputs
+dist/
+build/
+target/
+__pycache__/
+*.pyc
+*.class
+
+# Logs, Testing & Local Databases
+logs/
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+*.sqlite
+*.db
+tmp/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
